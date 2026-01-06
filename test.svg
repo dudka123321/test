@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<x:html xmlns:x="http://www.w3.org/1999/xhtml">
+<x:script>
+   alert(document.domain);
+</x:script>
+</x:html>
